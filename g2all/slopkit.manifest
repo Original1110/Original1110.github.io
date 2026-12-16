@@ -2,8 +2,8 @@ CACHE:
 ../img.jpg
 ../style.css
 index.html
-slopkit\host.js?v=10
-slopkit\chain_afunix.js?v=10
+slopkit\host.js
+slopkit\chain_afunix.js
 slopkit\core.js
 slopkit\mem.js
 slopkit\int64.js
