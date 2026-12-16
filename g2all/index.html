@@ -218,7 +218,8 @@ if (!isPS4) {
         }
         else if (fwNum = 14.04 || fwNum == 14.04) {
             var script = document.createElement('script');
-            script.src = "slopkit/chain_afunix.js";
+            script.type = 'module';
+            script.src = "slopkit/chain_afunix.js?v=19";
             script.onerror = onScriptError;
             document.head.appendChild(script);
         }
