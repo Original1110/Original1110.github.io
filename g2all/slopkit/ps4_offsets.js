@@ -884,7 +884,7 @@ PS4["14.04"] = Object.assign({}, PS4["14.00"], {
         + "kernel=1404-IMAGE-IN-HAND-BUT-NO-BLOB-kpatch-DISABLED "
         + "note=BOTH-ENDS-OF-THE-14.02-CHAIN-ARE-CLOSED-ON-14.04-sdma-f_attach-"
         + "gained-a-kn_fp-check-and-rt_msg2-gained-bzero(w_tmem)-so-the-kbase-"
-        + "leak-is-patched=>UQBNOrnQlzo3ftqm0Jj5Sf9zEHlPApapd-rWsAHREzkweiTw"
+        + "leak-is-patched=>USERLAND-AND-RECON-ONLY-this-row-exists-to-READ-"
         + "the-patches-live-not-to-exploit-them",
 });
 
