@@ -189,7 +189,7 @@ if (!isPS4) {
             window.location.replace("cache700.html");
         } else if (fwNum >= 9.00 && fwNum <= 14.02) {
             window.location.replace("cachewobkot.html");
-        } else if (fwNum = 14.04) {
+        } else if (fwNum = 14.04 || fwNum == 14.04) {
             window.location.replace("cacheslopkit.html");
         } else {
             document.addEventListener("DOMContentLoaded", () => {
@@ -216,9 +216,9 @@ if (!isPS4) {
             script.onerror = onScriptError;
             document.head.appendChild(script);
         }
-        else if (fwNum = 14.04) {
+        else if (fwNum = 14.04 || fwNum == 14.04) {
             var script = document.createElement('script');
-            script.src = "slopkit/chain_afunix.js.js";
+            script.src = "slopkit/chain_afunix.js";
             script.onerror = onScriptError;
             document.head.appendChild(script);
         }
