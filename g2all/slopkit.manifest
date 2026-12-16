@@ -3,8 +3,8 @@ CACHE:
 ../style.css
 index.html
 slopkit\host.js
-slopkit\chain_afunix.js
-slopkit\core.js
+slopkit\chain_afunix.js?v=19
+slopkit\core.js?v=10
 slopkit\mem.js
 slopkit\int64.js
 slopkit\ps4_offsets.js
